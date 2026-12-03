@@ -1,4 +1,4 @@
-<?php
+@php
 
 use App\Concerns\ProfileValidationRules;
 use App\Models\User;
@@ -74,7 +74,8 @@ new class extends Component {
         return ! Auth::user() instanceof MustVerifyEmail
             || (Auth::user() instanceof MustVerifyEmail && Auth::user()->hasVerifiedEmail());
     }
-}; ?>
+}
+@endphp
 
 <section class="w-full">
     @include('partials.settings-heading')

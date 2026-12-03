@@ -1,4 +1,4 @@
-<?php
+@php
 
 use App\Concerns\PasswordValidationRules;
 use Illuminate\Support\Facades\Auth;
@@ -37,7 +37,8 @@ new class extends Component {
 
         Flux::toast(variant: 'success', text: 'Password has been updated');
     }
-}; ?>
+}
+@endphp
 
 <section class="w-full">
     @include('partials.settings-heading')

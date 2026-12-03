@@ -1,11 +1,11 @@
 <div>
     <livewire:tag.sidebar :tags="$tags" />
     <flux:main container>
-        @if (session('message'))
+        @session('message')
             <div class="p-4 bg-green-300 rounded-lg">
-                {{ session('message') }}
+                {{ $value }}
             </div>
-        @endif
+        @endsession
         <flux:card class="max-w-sm mx-auto">
             <form wire:submit="save" class="space-y-4">
                 <flux:heading size="lg">Edit Tag</flux:heading>

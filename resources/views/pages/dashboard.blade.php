@@ -1,4 +1,4 @@
-<?php
+@php
 
 use Illuminate\Support\Carbon;
 use Livewire\Component;
@@ -95,8 +95,8 @@ new class extends Component
             $avgSecs % 60
         )->format('g:i a');
     }
-};
-?>
+}
+@endphp
 
 <div>
     <div class="flex h-full w-full flex-1 flex-col gap-4 rounded-xl">

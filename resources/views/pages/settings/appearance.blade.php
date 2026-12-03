@@ -1,10 +1,11 @@
-<?php
+@php
 
 use Livewire\Component;
 
 new class extends Component {
     //
-}; ?>
+}
+@endphp
 
 <section class="w-full">
     @include('partials.settings-heading')
