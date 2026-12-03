@@ -1,12 +1,12 @@
-<?php
+@php
 
 use Livewire\Component;
 
 new class extends Component
 {
     public $tags;
-};
-?>
+}
+@endphp
 
 <div class="contents">
     <flux:sidebar sticky>

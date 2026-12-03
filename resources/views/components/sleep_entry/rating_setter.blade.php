@@ -1,4 +1,4 @@
-<?php
+@php
 
 use Livewire\Attributes\Reactive;
 use Livewire\Component;
@@ -12,8 +12,8 @@ new class extends Component
     {
         $this->dispatch('update-rating', rating: $newRating);
     }
-};
-?>
+}
+@endphp
 
 <div>
     <flux:field>

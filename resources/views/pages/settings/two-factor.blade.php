@@ -1,4 +1,4 @@
-<?php
+@php
 
 use Laravel\Fortify\Actions\ConfirmTwoFactorAuthentication;
 use Laravel\Fortify\Actions\DisableTwoFactorAuthentication;
@@ -175,7 +175,8 @@ new class extends Component {
             'buttonText' => __('Continue'),
         ];
     }
-} ?>
+}
+@endphp
 
 <section class="w-full">
     @include('partials.settings-heading')

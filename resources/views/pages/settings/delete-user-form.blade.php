@@ -1,4 +1,4 @@
-<?php
+@php
 
 use App\Concerns\PasswordValidationRules;
 use App\Livewire\Actions\Logout;
@@ -23,7 +23,8 @@ new class extends Component {
 
         $this->redirect('/', navigate: true);
     }
-}; ?>
+}
+@endphp
 
 <section class="mt-10 space-y-6">
     <div class="relative mb-5">
